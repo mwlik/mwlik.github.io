@@ -132,3 +132,17 @@ main .blog-post .photo-row img {
     height: 34vw;
   }
 }
+
+/* two photos side by side, each half the text column */
+main .blog-post .photo-cols {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+main .blog-post .photo-cols > div {
+  flex: 1;
+}
+main .blog-post .photo-cols img {
+  max-width: 100%;
+  border-radius: 4px;
+}
