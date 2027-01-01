@@ -111,3 +111,24 @@ main .blog-post.rtl-post p {
 .posts-list article.rtl-preview .blog-tags .list-inline-item {
   margin: 0;
 }
+
+/* side-by-side photos rendered at one shared height; the pair may be wider
+   than the text column, so center it in the reader's view */
+main .blog-post .photo-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+main .blog-post .photo-row img {
+  height: 40vw;
+  max-height: 560px;
+  width: auto;
+  max-width: none; /* override the theme's img{max-width:100%} */
+  border-radius: 4px;
+}
+/* keep the pair inside a phone viewport (40vw would still overflow it) */
+@media (max-width: 576px) {
+  main .blog-post .photo-row img {
+    height: 34vw;
+  }
+}

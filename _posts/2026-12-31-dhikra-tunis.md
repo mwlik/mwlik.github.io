@@ -57,9 +57,9 @@ rtl: true
 
 وقد رأينا في قرطاج تجسيد قبر شاب قرطاجي سومه [أريش](https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D9%89_%D8%A8%D9%8A%D8%B1%D8%B5%D8%A7) عاش حوالي ست قرون قبل الميلاد, وعلى ما يبدو فإن سنورا يحرس قبره:
 
-<div style="display:flex;gap:8px;align-items:center">
-<div style="flex:1"><img src="/assets/img/tunis/tomb-1.jpg" style="max-width:100%;border-radius:4px" alt="قبر شاب قرطاجي" /></div>
-<div style="flex:1"><img src="/assets/img/tunis/tomb-2.jpg" style="max-width:100%;border-radius:4px" alt="سنور يحرس القبر" /></div>
+<div class="photo-row">
+<img src="/assets/img/tunis/tomb-1.jpg" alt="قبر شاب قرطاجي" />
+<img src="/assets/img/tunis/tomb-2.jpg" alt="سنور يحرس القبر" />
 </div>
 
 فتلك قرطاج, لا زلنا نرى فيها ما تحار به النفس وتعجب حتى عدنا, وقد صدق أول جغرافيي الأندلس [أبو عبيد البكري](https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B9%D8%A8%D9%8A%D8%AF_%D8%A7%D9%84%D8%A8%D9%83%D8%B1%D9%8A) حين [قال](https://shamela.ws/book/23849/677#:~:text=%D9%88%D9%84%D9%88%20%D8%AF%D8%AE%D9%84%D9%87%D8%A7%20%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%20%D8%A3%D9%8A%D9%91%D8%A7%D9%85%20%D8%B9%D9%85%D8%B1%D9%87%20%D9%88%D8%AA%D8%AF%D8%A8%D9%91%D8%B1%20%D9%81%D9%8A%D9%87%D8%A7%20%C2%AB%D8%A7%C2%BB%20%D9%84%D8%B1%D8%A3%D9%89%20%D9%83%D9%84%D9%91%20%D9%8A%D9%88%D9%85%20%D9%85%D8%B3%D8%AA%D8%A3%D9%86%D9%81%20%D8%A3%D8%B9%D8%AC%D9%88%D8%A8%D8%A9%20%D9%84%D9%85%20%D9%8A%D8%B1%D9%87%D8%A7%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%81):
